@@ -1,0 +1,31 @@
+ticket_id,category,priority,ticket_text
+HD001,Network/VPN,High,VPN disconnects whenever I join a video meeting from home
+HD002,Network/VPN,Medium,Office WiFi is slow and network connection drops frequently
+HD003,Network/VPN,High,Cannot connect to corporate VPN after laptop restart
+HD004,Network/VPN,Low,WiFi password is not working on my office laptop
+HD005,Email/Calendar,Medium,Outlook is not syncing calendar events with my phone
+HD006,Email/Calendar,High,Emails remain stuck in outbox and are not being sent
+HD007,Email/Calendar,Low,Need help creating a shared calendar for my project team
+HD008,Email/Calendar,Medium,Meeting invitation does not appear in Outlook calendar
+HD009,Access/Password,High,Account locked after several incorrect login attempts
+HD010,Access/Password,Medium,Please reset my password because I cannot sign in
+HD011,Access/Password,Low,Need access permission to the shared project folder
+HD012,Access/Password,High,Multi factor authentication code is not arriving on my mobile
+HD013,Hardware,Medium,Laptop battery drains quickly even after full charging
+HD014,Hardware,High,External monitor shows no display when connected to laptop
+HD015,Hardware,Low,Keyboard keys are not responding properly
+HD016,Hardware,Medium,Office printer is not detecting my laptop
+HD017,Software/Installation,High,Application installation fails with an error during setup
+HD018,Software/Installation,Medium,Python package installation gives dependency conflict
+HD019,Software/Installation,Low,Need help updating the desktop application to latest version
+HD020,Software/Installation,High,IDE crashes immediately after the latest software update
+HD021,Network/VPN,Medium,VPN is connected but internal company website will not open
+HD022,Email/Calendar,High,Outlook keeps asking for credentials and disconnects
+HD023,Access/Password,Medium,New employee needs access to source code repository
+HD024,Hardware,Low,Webcam is not detected during online meetings
+HD025,Software/Installation,Medium,The browser extension is not installing in Chrome
+HD026,Network/VPN,Low,Internet works but internal network drive is unavailable
+HD027,Email/Calendar,Medium,Calendar reminders are not appearing on my desktop
+HD028,Access/Password,Low,Unable to access the HR portal with company credentials
+HD029,Hardware,High,Laptop overheats and shuts down during long development sessions
+HD030,Software/Installation,Low,Need instructions to install the approved code editor
